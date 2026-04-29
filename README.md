@@ -7,6 +7,8 @@ The application allows users to store, retrieve, update, and delete basic person
 
 The main purpose of this app is to understand the concept of data persistence in mobile applications and how small amounts of data can be managed efficiently using key-value storage.
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/ec7c08c1-67bf-479b-ac7d-8f5458488a18" />
+
 ---
 
 #### 2. Objective
